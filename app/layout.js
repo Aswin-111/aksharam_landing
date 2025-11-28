@@ -1,0 +1,23 @@
+import { Inter } from "next/font/google";
+import "./globals.css";
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+});
+console.log(inter);
+
+export const metadata = {
+  title: "Aksharam",
+  description: "Official page of aksharam museum",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body className={`${inter.variable} font-inter antialiased`}>
+        {children}
+      </body>
+    </html>
+  );
+}
